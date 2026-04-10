@@ -1,0 +1,4 @@
+gcc -fopenmp -O2 main.c -o suffix_tree
+./main
+
+python plot_results.py --show  
